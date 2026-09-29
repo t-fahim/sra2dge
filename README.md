@@ -6,9 +6,9 @@ The goal of this project is to provide a reproducible, end-to-end path from publ
 
 ## Table of Contents
 
-- [sra2dge](#sra2dge)
-  - [Table of Contents](#table-of-contents)
-  - [Business Understanding](#business-understanding)
+- [sra2dge](sra2dge)
+  - [Table of Contents](table-of-contents)
+- [Business Understanding](#business-understanding)
   - [Data Understanding](#data-understanding)
   - [Screenshots / Visualizations](#screenshots--visualizations)
   - [Technologies](#technologies)
