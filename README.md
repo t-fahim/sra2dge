@@ -6,21 +6,19 @@ The goal of this project is to provide a reproducible, end-to-end path from publ
 
 ## Table of Contents
 
-- [sra2dge](sra2dge)
-  - [Table of Contents](table-of-contents)
 - [Business Understanding](#business-understanding)
-  - [Data Understanding](#data-understanding)
-  - [Screenshots / Visualizations](#screenshots--visualizations)
-  - [Technologies](#technologies)
-  - [Setup](#setup)
+- [Data Understanding](#data-understanding)
+- [Screenshots / Visualizations](#screenshots--visualizations)
+- [Technologies](#technologies)
+- [Setup](#setup)
     - [Prerequisites](#prerequisites)
     - [Installation](#installation)
     - [Option 1: Direct Launch](#option-1-direct-launch)
     - [Option 2: From Inside RStudio](#option-2-from-inside-rstudio)
     - [Run the Application](#run-the-application)
-  - [Approach](#approach)
-  - [Status](#status)
-  - [Credits](#credits)
+- [Approach](#approach)
+- [Status](#status)
+- [Credits](#credits)
 
 ## Business Understanding
 
@@ -54,9 +52,9 @@ _(Add example outputs here, such as:)_
 ## Technologies
 
 - **R** / **Bioconductor**
-  - `DESeq2` — differential expression analysis
-  - `tximport` / `tximeta` — importing quantification results (if applicable)
-  - `ggplot2`, `pheatmap`, `EnhancedVolcano` — visualization
+    - `DESeq2` — differential expression analysis
+    - `tximport` / `tximeta` — importing quantification results (if applicable)
+    - `ggplot2`, `pheatmap`, `EnhancedVolcano` — visualization
 - **SRA Toolkit** (`prefetch`, `fasterq-dump`) — downloading raw reads from SRA
 - **Quality control**: `FastQC`, `MultiQC`
 - **Trimming**: `Trim Galore` / `fastp`
@@ -101,9 +99,9 @@ Choose one of these methods to launch your app:
 - **Method 1 (UI Button):** Open your `app.R` (or `ui.R`/`server.R`) file in RStudio. Click the green **Run App** button in the top-right corner of the script editor window.
 - **Method 2 (Keyboard Shortcut):** Press `Ctrl + Shift + Enter` (Windows/Linux) or `Cmd + Shift + Enter` (macOS).
 - **Method 3 (Console Command):**
-  ```R
-  shiny::runApp("path/to/sra2dge")
-  ```
+    ```R
+    shiny::runApp("path/to/sra2dge")
+    ```
 
 ## Approach
 
