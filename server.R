@@ -624,7 +624,9 @@ function(input, output, session) {
         figures_dir <- file.path(rv$base_dir, "figures")
         
         data <- active_contrast_res()
-        clean_label <- gsub(" ", "_", data$label)
+        # Strip characters that are invalid in filenames (e.g. ":" from GEO
+        # factor labels such as "disease state: ..."), not just spaces.
+        clean_label <- gsub("^_+|_+$", "", gsub("[^A-Za-z0-9]+", "_", data$label))
         
         write.csv(data$res_df,
                   file.path(
@@ -665,7 +667,7 @@ function(input, output, session) {
     # 17. Download Handler
     output$download_sig <- downloadHandler(
         filename = function() {
-            clean_label <- gsub(" ", "_", active_contrast_res()$label)
+            clean_label <- gsub("^_+|_+$", "", gsub("[^A-Za-z0-9]+", "_", active_contrast_res()$label))
             paste0("DESeq2_SIG_", clean_label, ".csv")
         },
         content = function(file) {
