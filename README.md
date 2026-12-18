@@ -15,6 +15,30 @@ downloadable result tables.
 > FastQC/Salmon/Snakemake has been removed — none of those tools are used
 > by the current code.
 
+## Table of Contents
+
+- [Workflow at a glance](#workflow-at-a-glance)
+- [Example results (`figures/`)](#example-results-figures)
+  - [IPF vs Normal](#ipf-vs-normal)
+  - [SSc-ILD vs Normal](#ssc-ild-vs-normal)
+  - [IPF vs SSc-ILD](#ipf-vs-ssc-ild)
+  - [Raw app export at default thresholds (IPF vs Normal)](#raw-app-export-at-default-thresholds-ipf-vs-normal)
+  - [Reading the figures](#reading-the-figures)
+- [Example dataset: GSE231693](#example-dataset-gse231693)
+- [How it works](#how-it-works)
+  - [Defaults worth knowing](#defaults-worth-knowing)
+- [Technologies](#technologies)
+- [Setup](#setup)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+  - [Option 1: Direct launch](#option-1-direct-launch)
+  - [Option 2: From inside RStudio](#option-2-from-inside-rstudio)
+  - [Run the application](#run-the-application)
+- [Project structure](#project-structure)
+- [Outputs](#outputs)
+- [Status](#status)
+- [Credits](#credits)
+
 ## Workflow at a glance
 
 The app is a guided four-tab pipeline (`ui.R` / `server.R` / `global.R`):
